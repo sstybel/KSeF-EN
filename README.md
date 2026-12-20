@@ -1,6 +1,6 @@
 # 📬 KSeF Invoice Download System - English version / [*Polish version*](https://github.com/sstybel/KSeF-PL)
 
-<a href="https://github.com/sstybel/KSeF-PL/releases/latest"><img alt="Static Badge" src="https://img.shields.io/badge/download-red?style=for-the-badge&label=stable&color=%23FF0000&link=https%3A%2F%2Fgithub.com%2Fsstybel%2FKSeF-PL%2Freleases%2Flatest"></a> ![GitHub Release](https://img.shields.io/github/v/release/sstybel/KSeF-PL?sort=date&display_name=release&style=for-the-badge&logo=github&label=release&link=https%3A%2F%2Fgithub.com%2Fsstybel%2FKSeF-PL) ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/sstybel/KSeF-PL/total?style=for-the-badge&logo=github&link=https%3A%2F%2Fgithub.com%2Fsstybel%2FKSeF-PL)
+<a href="https://github.com/sstybel/KSeF-EN/releases/latest"><img alt="Static Badge" src="https://img.shields.io/badge/download-red?style=for-the-badge&label=stable&color=%23FF0000&link=https%3A%2F%2Fgithub.com%2Fsstybel%2FKSeF-EN%2Freleases%2Flatest"></a> ![GitHub Release](https://img.shields.io/github/v/release/sstybel/KSeF-EN?sort=date&display_name=release&style=for-the-badge&logo=github&label=release&link=https%3A%2F%2Fgithub.com%2Fsstybel%2FKSeF-EN) ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/sstybel/KSeF-EN/total?style=for-the-badge&logo=github&link=https%3A%2F%2Fgithub.com%2Fsstybel%2FKSeF-EN)
 
 ---
 
@@ -55,42 +55,42 @@ You can use a token you already have or, for security reasons, generate a new to
 
 To do this, go to the [**National e-Invoice System**](https://ksef.podatki.gov.pl/) website – [**https://ksef.podatki.gov.pl/**](https://ksef.podatki.gov.pl/) and click the **“[`Log in to KSeF`](https://ap.ksef.mf.gov.pl/web/)”** button.
 
-![Screen-Shot](https://github.com/sstybel/KSeF-PL/blob/main/images/01.png)
+![Screen-Shot](https://github.com/sstybel/KSeF-EN/blob/main/images/01.png)
 
 This takes us to the login page, where we choose the **“[`Authenticate in the National e-Invoice System`](https://ap.ksef.mf.gov.pl/web/)”** tile.
 
-![Screen-Shot](https://github.com/sstybel/KSeF-PL/blob/main/images/02.png)
+![Screen-Shot](https://github.com/sstybel/KSeF-EN/blob/main/images/02.png)
 
 As the login method we choose **“[`Log in via login.gov.pl`](https://ap.ksef.mf.gov.pl/web/login)”**.
 
-![Screen-Shot](https://github.com/sstybel/KSeF-PL/blob/main/images/03.png)
+![Screen-Shot](https://github.com/sstybel/KSeF-EN/blob/main/images/03.png)
 
 Next, we enter the **NIP** (Tax ID) of the entity for which we will be downloading **KSeF** invoices and click the **“`Authenticate`”** button.
 
-![Screen-Shot](https://github.com/sstybel/KSeF-PL/blob/main/images/04.png)
+![Screen-Shot](https://github.com/sstybel/KSeF-EN/blob/main/images/04.png)
 
 In the next step, we choose how to log in to the services of the [**Ministry of Finance**](https://www.gov.pl/web/finanse), e.g. using the [**mObywatel**](https://www.gov.pl/web/mobywatel) app.
 
-![Screen-Shot](https://github.com/sstybel/KSeF-PL/blob/main/images/05.png)
+![Screen-Shot](https://github.com/sstybel/KSeF-EN/blob/main/images/05.png)
 
 After authentication, we are logged in to the **National e-Invoice System – KSeF Taxpayer Application**, where we go to the **“`Tokens`”** section and select **“`Generate token`”**.
 
-![Screen-Shot](https://github.com/sstybel/KSeF-PL/blob/main/images/06.png)
+![Screen-Shot](https://github.com/sstybel/KSeF-EN/blob/main/images/06.png)
 
 We fill in the form by providing:
 1.	The token name;
 2.	Setting the token's permissions – we tick ***“viewing invoices”*** and ***viewing session history (generating UPO)***;
 3.	Clicking the **“`Generate token`”** button.
 
-![Screen-Shot](https://github.com/sstybel/KSeF-PL/blob/main/images/07.png)
+![Screen-Shot](https://github.com/sstybel/KSeF-EN/blob/main/images/07.png)
 
 If the token does not appear, keep pressing the **“`Refresh`”** button until you see the token.
 
-![Screen-Shot](https://github.com/sstybel/KSeF-PL/blob/main/images/08.png)
+![Screen-Shot](https://github.com/sstybel/KSeF-EN/blob/main/images/08.png)
 
 Usually after one or two refreshes we will see our new token. The token is displayed only once, so you must copy it (the **“`Copy`”** button) and save it in a safe place; otherwise you will have to revoke it and generate it again – repeating the whole token generation procedure from scratch.
 
-![Screen-Shot](https://github.com/sstybel/KSeF-PL/blob/main/images/09.png)
+![Screen-Shot](https://github.com/sstybel/KSeF-EN/blob/main/images/09.png)
 
 You now have a generated token and can proceed to testing and configuring the script.
 
@@ -359,7 +359,7 @@ d-----        18.03.2026     19:27                Stan
 
 The invoice list has been downloaded (or updated) in the **`marzec_2026.csv`** file.
 
-![Screen-Shot](https://github.com/sstybel/KSeF-PL/blob/main/images/10.png)
+![Screen-Shot](https://github.com/sstybel/KSeF-EN/blob/main/images/10.png)
 
 The description of the **CSV** header fields is as follows:
 - **ksefSubjectType** - **KSeF** invoice type: **Subject1** (sales invoice), **Subject2** (purchase invoice), **Subject3** (other companies'), **SubjectAuthorized** (authorized);
@@ -447,7 +447,7 @@ d-----        18.03.2026     19:27                Stan
 
 The list of session and invoice UPO has been downloaded (or updated) in the **`upo_marzec_2026.csv`** file.
 
-![Screen-Shot](https://github.com/sstybel/KSeF-PL/blob/main/images/13.png)
+![Screen-Shot](https://github.com/sstybel/KSeF-EN/blob/main/images/13.png)
 
 The description of the **CSV** header fields is as follows:
 - **SessionSubjectType** - **KSeF** **UPO** session type: **UPOSession** (session UPO), **UPOInvoice** (invoice UPO);
@@ -592,7 +592,7 @@ PS M:\KSeF-Firma>
 
 The invoices and UPO in **PDF** format have been generated.
 
-![Screen-Shot](https://github.com/sstybel/KSeF-PL/blob/main/images/11.png)
+![Screen-Shot](https://github.com/sstybel/KSeF-EN/blob/main/images/11.png)
 
 ## 📝 Script automating the process of downloading and generating KSeF documents in Windows PowerShell
 
@@ -743,7 +743,7 @@ Finally, we run five commands, in line with what we planned above, using the var
   $QUIET
 ```
 
-The complete script can be downloaded from the [**KSeF.ps1**](https://github.com/sstybel/KSeF-PL/blob/main/KSeF.ps1) repository.
+The complete script can be downloaded from the [**KSeF.ps1**](https://github.com/sstybel/KSeF-EN/blob/main/KSeF.ps1) repository.
 
 ## 📆 Creating a Windows scheduled task to run the automation
 
@@ -757,15 +757,15 @@ As for invoking a script written in [**Windows PowerShell**](https://learn.micro
 - Add arguments (optional): **`-ExecutionPolicy Bypass M:\KSeF-Firma\KSeF.ps1`**
 - Start in (optional): **`M:\KSeF-Firma\`**
 
-You can download the exported Task Scheduler task from the repository: [**BONO-IT_KSeF.xml**](https://github.com/sstybel/KSeF-PL/blob/main/KSeF.ps1).
+You can download the exported Task Scheduler task from the repository: [**BONO-IT_KSeF.xml**](https://github.com/sstybel/KSeF-EN/blob/main/KSeF.ps1).
 
-![Screen-Shot](https://github.com/sstybel/KSeF-PL/blob/main/images/12.png)
+![Screen-Shot](https://github.com/sstybel/KSeF-EN/blob/main/images/12.png)
 
 ---
 
 ## 💾 Download
 
-<a href="https://github.com/sstybel/KSeF-PL/releases/latest"><img alt="Static Badge" src="https://img.shields.io/badge/download-red?style=for-the-badge&label=stable&color=%23FF0000&link=https%3A%2F%2Fgithub.com%2Fsstybel%2FKSeF-PL%2Freleases%2Flatest"></a> ![GitHub Release](https://img.shields.io/github/v/release/sstybel/KSeF-PL?sort=date&display_name=release&style=for-the-badge&logo=github&label=release&link=https%3A%2F%2Fgithub.com%2Fsstybel%2FKSeF-PL) ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/sstybel/KSeF-PL/total?style=for-the-badge&logo=github&link=https%3A%2F%2Fgithub.com%2Fsstybel%2FKSeF-PL)
+<a href="https://github.com/sstybel/KSeF-EN/releases/latest"><img alt="Static Badge" src="https://img.shields.io/badge/download-red?style=for-the-badge&label=stable&color=%23FF0000&link=https%3A%2F%2Fgithub.com%2Fsstybel%2FKSeF-EN%2Freleases%2Flatest"></a> ![GitHub Release](https://img.shields.io/github/v/release/sstybel/KSeF-EN?sort=date&display_name=release&style=for-the-badge&logo=github&label=release&link=https%3A%2F%2Fgithub.com%2Fsstybel%2FKSeF-EN) ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/sstybel/KSeF-EN/total?style=for-the-badge&logo=github&link=https%3A%2F%2Fgithub.com%2Fsstybel%2FKSeF-EN)
 
 ## 🧑‍💻 GitHub
 
