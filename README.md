@@ -1,4 +1,4 @@
-# 📬 KSeF Invoice Download System - English version / [*Polish version*](https://github.com/sstybel/KSeF-PL)
+# 📬 KSeF Invoice Download System - English version / [*wersja Polska*](https://github.com/sstybel/KSeF-PL)
 
 <a href="https://github.com/sstybel/KSeF-EN/releases/latest"><img alt="Static Badge" src="https://img.shields.io/badge/download-red?style=for-the-badge&label=stable&color=%23FF0000&link=https%3A%2F%2Fgithub.com%2Fsstybel%2FKSeF-EN%2Freleases%2Flatest"></a> ![GitHub Release](https://img.shields.io/github/v/release/sstybel/KSeF-EN?sort=date&display_name=release&style=for-the-badge&logo=github&label=release&link=https%3A%2F%2Fgithub.com%2Fsstybel%2FKSeF-EN) ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/sstybel/KSeF-EN/total?style=for-the-badge&logo=github&link=https%3A%2F%2Fgithub.com%2Fsstybel%2FKSeF-EN)
 
@@ -6,7 +6,7 @@
 
 ## 📘 Table of Contents
 
-- [📬 KSeF Invoice Download System - English version / *Polish version*](#-ksef-invoice-download-system---english-version--polish-version)
+- [📬 KSeF Invoice Download System - English version / *wersja Polska*](#-ksef-invoice-download-system---english-version--wersja-polska)
   - [📘 Table of Contents](#-table-of-contents)
   - [📜 Introduction](#-introduction)
   - [💵 Creating a token in the KSeF system](#-creating-a-token-in-the-ksef-system)
